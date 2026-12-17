@@ -6,4 +6,4 @@ Web informativa de RED Condición Autista Andalucía.
 
 ## Newsletter semanal
 
-[Instrucciones para subir y publicar nuevos PDF](newsletters/README.md).
+[Instrucciones para subir y publicar nuevas ediciones en PDF, Markdown o texto](newsletters/README.md).

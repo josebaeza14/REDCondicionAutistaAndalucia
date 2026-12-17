@@ -19,7 +19,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Generar listado de newsletters
-        run: node scripts/generate-newsletters.mjs
+        run: |
+          python3 -m pip install --target "$RUNNER_TEMP/boletines" markdown-it-py==4.0.0 mdurl==0.1.2
+          PYTHONPATH="$RUNNER_TEMP/boletines" python3 scripts/newsletters.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

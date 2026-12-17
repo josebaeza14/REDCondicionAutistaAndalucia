@@ -1,10 +1,13 @@
-# Publicar una newsletter semanal
+# Publicar una newsletter
 
-1. Guarda la newsletter como PDF (preferiblemente accesible).
-2. Ponle un nombre como `2026-12-17-Actualidad de RED.pdf`: la fecha debe comenzar con AAAA-MM-DD. Lo demás será el título que aparece en la web. Si no añades título, se mostrará «Newsletter semanal».
-3. En GitHub entra en la carpeta [newsletters](https://github.com/josebaeza14/REDCondicionAutistaAndalucia/tree/main/newsletters). Selecciona **Add file > Upload files**, arrastra el PDF y elige **Commit changes** en la rama main.
-4. Espera a que termine el despliegue de GitHub Pages (pestaña Actions). El PDF aparecerá automáticamente en [Newsletter semanal](https://www.redcondicionautistaandalucia.org/newsletter.html), ordenado por fecha de más reciente a más antigua.
+[Sube los archivos aquí](https://github.com/josebaeza14/REDCondicionAutistaAndalucia/upload/main/newsletters) y confirma con **Commit changes** en main. Cuando termine GitHub Actions, aparecerán en [Newsletter semanal](https://www.redcondicionautistaandalucia.org/newsletter.html).
 
-No hace falta modificar HTML, JavaScript ni el listado. Los PDF sin una fecha válida en el nombre también aparecerán, después de las ediciones fechadas. Puedes retirar una edición eliminando su PDF de esta carpeta y confirmando los cambios.
+Usa la fecha AAAA-MM-DD seguida de un título opcional. Guarda el texto en UTF-8.
 
-Publica únicamente documentos autorizados para difusión pública; evita incluir datos personales no destinados a publicación.
+- `2026-12-17.md` permite títulos, listas, enlaces, imágenes y negritas. La primera línea con «# » al principio del documento da título a la edición. Guarda las imágenes junto al texto y usa por ejemplo `![Descripción](foto.jpg)`.
+- `2026-12-17-Actualidad de RED.txt` conserva los párrafos y saltos de línea. Si el nombre solo contiene la fecha, la primera línea breve se usa como título cuando hay más texto.
+- `2026-12-17.pdf` permite leer el original en navegadores compatibles, abrirlo aparte y descargarlo.
+
+Para juntar texto y PDF usa exactamente el mismo nombre antes de la extensión. Si coinciden MD y TXT tiene prioridad el Markdown con contenido. Los archivos sin fecha válida quedan al final. README no se publica como edición.
+
+Para corregir una edición sustituye el archivo con el mismo nombre. Para retirarla elimina todos sus formatos y confirma los cambios. El repositorio es público. Sube solo materiales autorizados para difusión pública.
